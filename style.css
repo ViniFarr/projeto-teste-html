@@ -1,0 +1,12 @@
+body{
+    background: linear-gradient(purple,orange );
+    background-repeat: no-repeat;
+}
+
+.oculta{
+    visibility: hidden;
+}
+
+img{
+    width: 200px
+}
